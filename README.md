@@ -39,6 +39,12 @@
   - **Password:** `admin1234`
   - *(สามารถลงทะเบียนสร้างบัญชีผู้ใช้งานใหม่ได้ผ่านหน้า Sign Up)*
 
+### Interface Preview
+
+| Active Deployments Dashboard | Managed PostgreSQL 16 & Storage |
+| :---: | :---: |
+| <img src="./docs/deployments-dashboard.png" alt="AI Cloud Active Deployments" width="100%" /> | <img src="./docs/managed-databases.png" alt="AI Cloud Managed PostgreSQL 16" width="100%" /> |
+
 ---
 
 ## 1. ปัญหาที่ระบบแก้ไข (Business & Engineering Pain Points)
